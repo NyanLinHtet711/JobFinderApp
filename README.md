@@ -65,14 +65,7 @@ Wishlist → Applied → Phone Screen → Interview → Offer → Accepted
 ### 📊 Dashboard
 ```
 📊  JOB SEARCH DASHBOARD
-────────────────────────────────────────────────
-🔄  Pipeline Breakdown
-  Wishlist        █                     1
-  Applied         ██                    2
-  Interview       █                     1
-  Offer           █                     1
-  Rejected        █                     1
-  TOTAL                                 6
+                              6
 
 📈  Key Metrics
   Response Rate       : 66.7%

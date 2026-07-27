@@ -12,9 +12,9 @@ job_tracker/
 ├── database.py       # SQLite schema + all CRUD operations
 ├── stats.py          # Pipeline analytics & dashboard
 ├── resume_parser.py  # Keyword extraction & resume ↔ JD matching
-├── reminders.py      # Terminal & email reminders
-├── seed_demo.py      # Populate DB with demo data
-├── jobs.db           # SQLite database (auto-created on first run)
+├── reminders.py     
+├── seed_demo.py      
+├── jobs.db           
 └── README.md
 ```
 

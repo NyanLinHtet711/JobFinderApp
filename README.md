@@ -86,21 +86,7 @@ Wishlist → Applied → Phone Screen → Interview → Offer → Accepted
 - **Terminal**: upcoming interviews + stale applications (14+ days without update)
 - **Email**: daily HTML digest via Gmail SMTP (see config below)
 
----
 
-## 📧 Email Setup (optional)
-
-Set environment variables before running:
-
-```bash
-export SMTP_USER="you@gmail.com"
-export SMTP_PASS="your_gmail_app_password"   # Generate at myaccount.google.com/apppasswords
-export REMINDER_TO="you@gmail.com"
-
-python main.py   # then choose option 12
-```
-
-> **Tip:** Use Gmail's "App Passwords" (not your main password) for SMTP access.
 
 ---
 
